@@ -157,7 +157,7 @@ A modern and responsive personal portfolio website built to showcase my technica
 * About Me and professional profile section
 * Education and achievements section
 
-<a href="https://github.com/pradoshpriyan/[repository]">
+<a href="https://github.com/pradoshpriyan/Portfolio">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
