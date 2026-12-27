@@ -109,23 +109,29 @@ My projects focus on solving practical problems while improving my understanding
 
 ### Full-Stack Application
 
-**[TODO APP]**
+**[WORKCENTRAL]**
 
-A Java-based To-Do application designed to help users create, manage, update, and track their daily tasks through a simple and organized interface.
+A full-stack team workspace management platform built to help small teams (3–20 members) organize projects, manage tasks, collaborate through discussions, share announcements, and track team activities in one centralized workspace. Features secure authentication, role-based access control, and automated notifications to simplify team collaboration.
 
 **Technology**
 
-`Java` `Spring Boot` `Maven` `MySQL`
+`React` `TypeScript` `Java` `Spring Boot` `PostgreSQL` `Spring Security` `JWT` `Flyway` `Docker` `Maven`
 
 **Features**
 
-* Add and manage tasks
-* Update task details and status
-* Delete completed or unwanted tasks
-* Mark tasks as completed
-* Task-based CRUD operations
+* Workspace creation and team member management
+* Role-based access control for Admins and Members
+* Project creation and task management
+* Kanban board with task status and priority tracking
+* Task assignments, comments, and activity timelines
+* Task checklists and file attachments
+* Workspace announcements and pinned updates
+* Email verification and invitation management
+* Real-time in-app notification system and email notifications
+* Secure JWT-based authentication
+* PostgreSQL database management with Flyway migrations
 
-<a href="https://github.com/pradoshpriyan/[repository]">
+<a href="https://github.com/pradoshpriyan/WorkCentral">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
